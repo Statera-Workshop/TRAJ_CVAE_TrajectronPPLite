@@ -1,0 +1,16 @@
+{
+ "name": "traj_trajectron",
+ "group": "TRAJ",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, below static ADE",
+ "metric": "ADE x100",
+ "value": 2.324,
+ "chance": 3.1891,
+ "first10_loss": -1.96829,
+ "last10_loss": -4.40847,
+ "gpu_h": 0.021,
+ "gpu": "1",
+ "date": "2026-12-14 10:11",
+ "notes": "FDE 4.550; constant velocity ADE/FDE 3.552/6.631; test windows 3232; steps 8000"
+}
